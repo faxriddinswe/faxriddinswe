@@ -1,6 +1,6 @@
 # Hi, I'm Faxriddin 👋
 
-**Backend & AI engineer** from Tashkent, Uzbekistan. I build REST APIs, multi-tenant SaaS products, Telegram bots and AI agents with **Python, FastAPI and PostgreSQL**.
+**Backend & AI engineer** from Tashkent, Uzbekistan. I build scalable systems, multi-tenant SaaS products, Telegram bots and AI agents with **Python, FastAPI and PostgreSQL**.
 
 - 💼 Python Engineer at Datheon (UK, remote)
 - 🎓 BSc Software Engineering student at PDP University (2025–2029)
