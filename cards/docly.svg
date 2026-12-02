@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="260" height="229" viewBox="0 0 260 229" role="img" aria-label="Docly: Multi-tenant clinic appointment SaaS with OTP booking and Telegram reminders">
 <title>Docly: Multi-tenant clinic appointment SaaS with OTP booking and Telegram reminders</title>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
+<defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#0369a1"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#064e3b"/><stop offset="1" stop-color="#0e7490"/></linearGradient>
 <clipPath id="cl"><path d="M6 0H254A6 6 0 0 1 260 6V132H0V6A6 6 0 0 1 6 0Z"/></clipPath></defs>
 <style>
+@keyframes fly{0%{transform:translate(0,0) rotate(-8deg);opacity:0}12%{opacity:1}80%{opacity:1}100%{transform:translate(44px,-22px) rotate(-8deg);opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-3px) scale(1.07)}}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
+@keyframes eye{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+@keyframes zoomS{0%,6%{transform:translate(0,0) scale(1)}28%,44%{transform:translate(var(--ax),var(--ay)) scale(1.8)}66%,82%{transform:translate(var(--bx),var(--by)) scale(1.8)}96%,100%{transform:translate(0,0) scale(1)}}
+@keyframes chip{0%,40%{opacity:0;transform:translateY(8px)}50%,86%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(0)}}
 text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 .fb{transform-box:fill-box}
 @keyframes grow{0%,8%{transform:scaleX(0)}45%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
