@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="229" viewBox="0 0 260 229" role="img" aria-label="Sherzod English: Website with teacher and student dashboards for an English teacher, plus Telegram notifications">
+<title>Sherzod English: Website with teacher and student dashboards for an English teacher, plus Telegram notifications</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c2d12"/><stop offset="1" stop-color="#0f766e"/></linearGradient>
+<clipPath id="cl"><path d="M6 0H254A6 6 0 0 1 260 6V132H0V6A6 6 0 0 1 6 0Z"/></clipPath></defs>
+<style>
+text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.fb{transform-box:fill-box}
+@keyframes grow{0%,8%{transform:scaleX(0)}45%,85%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes growY{0%,8%{transform:scaleY(0.15)}50%,85%{transform:scaleY(1)}100%{transform:scaleY(0.15)}}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@keyframes pop{0%,15%{opacity:0;transform:translateY(6px)}30%,80%{opacity:1;transform:translateY(0)}95%,100%{opacity:0;transform:translateY(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes sweep{0%,100%{transform:rotate(-60deg)}50%{transform:rotate(60deg)}}
+@keyframes ring{0%,60%,100%{transform:rotate(0)}65%{transform:rotate(14deg)}75%{transform:rotate(-14deg)}85%{transform:rotate(8deg)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes wave{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+@keyframes bubbleA{0%,5%{opacity:0}12%,42%{opacity:1}50%,100%{opacity:0}}
+@keyframes bubbleB{0%,50%{opacity:0}57%,92%{opacity:1}100%{opacity:0}}
+</style>
+<rect x=".5" y=".5" width="259" height="228" rx="6" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#cl)"><rect width="260" height="132" fill="url(#g)"/><rect x="14" y="22" width="110" height="92" rx="7" fill="#0b1220" opacity=".9"/><rect x="14" y="22" width="110" height="12" rx="7" fill="#1e293b"/><circle cx="23" cy="28" r="2.2" fill="#f87171"/><circle cx="31" cy="28" r="2.2" fill="#fbbf24"/><circle cx="39" cy="28" r="2.2" fill="#34d399"/><rect class="fb" x="26" y="74" width="12" height="34" rx="3" fill="#fb923c" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.0s infinite"/><rect class="fb" x="44" y="56" width="12" height="52" rx="3" fill="#fb923c" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.3s infinite"/><rect class="fb" x="62" y="82" width="12" height="26" rx="3" fill="#fb923c" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.6s infinite"/><rect class="fb" x="80" y="48" width="12" height="60" rx="3" fill="#fb923c" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.8999999999999999s infinite"/><rect class="fb" x="98" y="64" width="12" height="44" rx="3" fill="#fb923c" style="transform-origin:center bottom;animation:growY 4s ease-in-out 1.2s infinite"/><rect x="136" y="22" width="110" height="92" rx="7" fill="#0b1220" opacity=".9"/><rect x="136" y="22" width="110" height="12" rx="7" fill="#1e293b"/><circle cx="145" cy="28" r="2.2" fill="#f87171"/><circle cx="153" cy="28" r="2.2" fill="#fbbf24"/><circle cx="161" cy="28" r="2.2" fill="#34d399"/><rect class="fb" x="148" y="74" width="12" height="34" rx="3" fill="#2dd4bf" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.4s infinite"/><rect class="fb" x="166" y="56" width="12" height="52" rx="3" fill="#2dd4bf" style="transform-origin:center bottom;animation:growY 4s ease-in-out 0.7s infinite"/><rect class="fb" x="184" y="82" width="12" height="26" rx="3" fill="#2dd4bf" style="transform-origin:center bottom;animation:growY 4s ease-in-out 1.0s infinite"/><rect class="fb" x="202" y="48" width="12" height="60" rx="3" fill="#2dd4bf" style="transform-origin:center bottom;animation:growY 4s ease-in-out 1.2999999999999998s infinite"/><rect class="fb" x="220" y="64" width="12" height="44" rx="3" fill="#2dd4bf" style="transform-origin:center bottom;animation:growY 4s ease-in-out 1.6s infinite"/><g style="animation:bubbleA 6s ease-in-out infinite"><rect x="58" y="4" width="62" height="20" rx="9" fill="#fff"/><text x="89" y="18" font-size="11" font-weight="700" text-anchor="middle" fill="#9a3412">Hello!</text></g><g style="animation:bubbleB 6s ease-in-out infinite"><rect x="150" y="4" width="62" height="20" rx="9" fill="#fff"/><text x="181" y="18" font-size="11" font-weight="700" text-anchor="middle" fill="#115e59">Salom!</text></g><text x="69" y="126" font-size="8.5" text-anchor="middle" fill="#ffedd5">teacher</text><text x="191" y="126" font-size="8.5" text-anchor="middle" fill="#ccfbf1">student</text></g>
+<text x="14" y="154" font-size="14.5" font-weight="700" fill="#e6edf3">Sherzod English</text>
+<text x="14" y="170" font-size="11" fill="#8b949e">Website with teacher and student</text><text x="14" y="184" font-size="11" fill="#8b949e">dashboards for an English teacher,</text><text x="14" y="198" font-size="11" fill="#8b949e">plus Telegram notifications</text>
+<circle cx="19" cy="215" r="4.5" fill="#3178c6"/>
+<text x="29" y="219" font-size="10.5" fill="#8b949e">FastAPI · Next.js · TypeScript</text>
+</svg>

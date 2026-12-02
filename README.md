@@ -1,100 +1,74 @@
 <h1 align="center">Hey! Nice to see you. 👋</h1>
 
-<p align="center">
-  <b>Faxriddin Baxtiyorov</b> · Python backend &amp; AI engineer from Tashkent, Uzbekistan 🇺🇿
-</p>
+I'm **Faxriddin Baxtiyorov**, a Python backend &amp; AI engineer from **Tashkent, Uzbekistan** 🇺🇿. I build scalable systems, multi-tenant SaaS products, Telegram bots and AI agents with **Python, FastAPI and PostgreSQL**, with tests and CI behind them.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-</p>
+Recently I've been shipping [PostFlow](https://github.com/faxriddinswe/PostFlow), the open-source core of [Vedomost AI](https://github.com/faxriddinswe/vedomost-core) and the backend showcase of [Sherzod English](https://github.com/faxriddinswe/sherzod-english-showcase).
 
-I build scalable systems, multi-tenant SaaS products, Telegram bots and AI agents with **Python, FastAPI and PostgreSQL**. I like shipping real products that people actually use, with tests and CI behind them.
-
-- 💼 Python Engineer at Datheon (UK, remote)
-- 🎓 BSc Software Engineering student at PDP University (2025–2029)
-- 🌱 Focused on system architecture, security and shipping real products
-- 🔎 Open to Python backend / AI engineer roles (intern to middle), Tashkent or remote
-
-## Projects
+### Projects
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/PostFlow"><img src="https://opengraph.githubassets.com/1/faxriddinswe/PostFlow" alt="PostFlow"></a>
-      <br><b><a href="https://github.com/faxriddinswe/PostFlow">PostFlow</a></b> (<a href="https://postflow-production-3d1034f4.up.railway.app">live</a>)
-      <br>Writing studio for Telegram channels: live Telegram-style preview, drafts, scheduling, publishing streak.
-      <br><sub>FastAPI · PostgreSQL · React · TypeScript</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/vedomost-core"><img src="https://opengraph.githubassets.com/1/faxriddinswe/vedomost-core" alt="vedomost-core"></a>
-      <br><b><a href="https://github.com/faxriddinswe/vedomost-core">Vedomost AI (open-source core)</a></b>
-      <br>Deterministic score allocation and BSB/CHSB sheet generation (Excel, DOCX, PDF) for Uzbek schools. 190 tests, CI.
-      <br><sub>Python · Pydantic · pytest</sub>
-    </td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/PostFlow"><img src="cards/postflow.svg" alt="PostFlow" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/vedomost-core"><img src="cards/vedomost-core.svg" alt="Vedomost AI" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/sherzod-english-showcase"><img src="cards/sherzod-showcase.svg" alt="Sherzod English: backend" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/sherzod-english-showcase"><img src="https://opengraph.githubassets.com/1/faxriddinswe/sherzod-english-showcase" alt="sherzod-english-showcase"></a>
-      <br><b><a href="https://github.com/faxriddinswe/sherzod-english-showcase">Sherzod English: backend showcase</a></b>
-      <br>Sanitized backend modules of a production platform: Telegram initData verification, Redis one-time login codes, rate limiting, outbox pattern. 45 tests.
-      <br><sub>Python · Redis · JWT · pytest</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/English_project"><img src="https://opengraph.githubassets.com/1/faxriddinswe/English_project" alt="Sherzod English"></a>
-      <br><b><a href="https://github.com/faxriddinswe/English_project">Sherzod English</a></b> (<a href="https://sherzod-english.uz/">live</a>)
-      <br>Website with teacher and student dashboards for an English teacher, plus Telegram notifications.
-      <br><sub>FastAPI · Next.js · TypeScript</sub>
-    </td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/English_project"><img src="cards/sherzod-english.svg" alt="Sherzod English" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/Nargiza-Brend-Shop-AI-agent-Bot"><img src="cards/nargiza-bot.svg" alt="Nargiza Brend Shop Bot" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/docly"><img src="cards/docly.svg" alt="Docly" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/Nargiza-Brend-Shop-AI-agent-Bot"><img src="https://opengraph.githubassets.com/1/faxriddinswe/Nargiza-Brend-Shop-AI-agent-Bot" alt="Nargiza Brend Shop Bot"></a>
-      <br><b><a href="https://github.com/faxriddinswe/Nargiza-Brend-Shop-AI-agent-Bot">Nargiza Brend Shop Bot</a></b>
-      <br>Telegram bot replacing a family shop's paper debt notebook: debt ledger, reminders, AI agent (Gemini) for Uzbek text and voice.
-      <br><sub>Python · aiogram · PostgreSQL · Gemini</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/docly"><img src="https://opengraph.githubassets.com/1/faxriddinswe/docly" alt="Docly"></a>
-      <br><b><a href="https://github.com/faxriddinswe/docly">Docly</a></b>
-      <br>Multi-tenant clinic appointment SaaS with OTP booking and Telegram reminders.
-      <br><sub>FastAPI · PostgreSQL (RLS) · Next.js</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/rento"><img src="https://opengraph.githubassets.com/1/faxriddinswe/rento" alt="Rento"></a>
-      <br><b><a href="https://github.com/faxriddinswe/rento">Rento</a></b>
-      <br>Rental property and utility billing manager: meter readings, idempotent invoicing, FIFO payments, PDFs.
-      <br><sub>FastAPI · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/faxriddinswe/Depth-AI"><img src="https://opengraph.githubassets.com/1/faxriddinswe/Depth-AI" alt="QarzAI"></a>
-      <br><b><a href="https://github.com/faxriddinswe/Depth-AI">QarzAI</a></b>
-      <br>Multi-tenant debt-collection SaaS with LLM outreach in Uzbek and Russian.
-      <br><sub>FastAPI · PostgreSQL · pgvector</sub>
-    </td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/rento"><img src="cards/rento.svg" alt="Rento" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/Depth-AI"><img src="cards/qarzai.svg" alt="QarzAI" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/Blog"><img src="cards/blog.svg" alt="Blog" width="100%"></a></td>
   </tr>
 </table>
 
-## Tech stack
-
-**Languages:** Python, SQL, JavaScript, TypeScript, HTML/CSS  
-**Backend:** FastAPI, Django, Django REST Framework, Flask, REST, JWT, Swagger  
-**Data:** PostgreSQL, MySQL, Redis, SQLite, pgvector  
-**AI:** LLMs (Gemini), RAG, MCP, AI agents, Telegram Bot API, Telethon  
-**Tools:** Docker, Linux, Git, GitHub Actions, Pytest, Postman
-
-## Find me
+### Tech stack
 
 <p>
-  <a href="https://www.faxriddinswe.uz"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://t.me/faxriddinswe"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://www.linkedin.com/in/faxriddinswe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://medium.com/@faxriddinswe"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
-  <a href="https://www.upwork.com/freelancers/~01971fe9ae044eff5a"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django">
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest">
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+</p>
+
+### About me
+
+- 💼 Python Engineer at Datheon (UK, remote)
+- 🎓 BSc Software Engineering student at PDP University (2025–2029)
+- 🛠️ Lately: FastAPI + PostgreSQL products, Telegram bots and AI agents (Gemini, RAG, MCP)
+- 🌱 Focused on system architecture, security and shipping real products
+- 🔎 Open to Python backend / AI engineer roles (intern to middle), Tashkent or remote
+
+### Contact
+
+<p>
+<a href="https://www.faxriddinswe.uz"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://t.me/faxriddinswe"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://www.linkedin.com/in/faxriddinswe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://medium.com/@faxriddinswe"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
+<a href="https://www.upwork.com/freelancers/~01971fe9ae044eff5a"><img src="https://img.shields.io/badge/Upwork-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork"></a>
+<a href="https://x.com/faxriddinswe"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+</p>
+
+### Stats
+
+<p>
+  <img src="stats/activity.svg" alt="GitHub activity" width="49%">
+  <img src="stats/languages.svg" alt="Most used languages" width="49%">
 </p>
