@@ -20,7 +20,7 @@ Recently I've been shipping [PostFlow](https://github.com/faxriddinswe/PostFlow)
   <tr>
     <td width="33%"><a href="https://github.com/faxriddinswe/rento"><img src="cards/rento.svg" alt="Rento" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/faxriddinswe/Depth-AI"><img src="cards/qarzai.svg" alt="QarzAI" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/faxriddinswe/Blog"><img src="cards/blog.svg" alt="Blog" width="100%"></a></td>
+    <td width="33%"><a href="https://www.faxriddinswe.uz"><img src="cards/blog.svg" alt="Blog" width="100%"></a></td>
   </tr>
 </table>
 
