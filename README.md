@@ -98,10 +98,3 @@ I build scalable systems, multi-tenant SaaS products, Telegram bots and AI agent
   <a href="https://medium.com/@faxriddinswe"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://www.upwork.com/freelancers/~01971fe9ae044eff5a"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
 </p>
-
-## GitHub stats
-
-<p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=faxriddinswe&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faxriddinswe&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
