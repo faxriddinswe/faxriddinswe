@@ -8,12 +8,12 @@ Recently I've been shipping [PostFlow](https://github.com/faxriddinswe/PostFlow)
 
 <table>
   <tr>
+    <td width="33%"><a href="https://github.com/faxriddinswe/English_project"><img src="cards/sherzod-english.svg" alt="Sherzod English" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/faxriddinswe/PostFlow"><img src="cards/postflow.svg" alt="PostFlow" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/faxriddinswe/vedomost-core"><img src="cards/vedomost-core.svg" alt="Vedomost AI" width="100%"></a></td>
-    <td width="33%"><a href="https://github.com/faxriddinswe/sherzod-english-showcase"><img src="cards/sherzod-showcase.svg" alt="Sherzod English: backend" width="100%"></a></td>
   </tr>
   <tr>
-    <td width="33%"><a href="https://github.com/faxriddinswe/English_project"><img src="cards/sherzod-english.svg" alt="Sherzod English" width="100%"></a></td>
+    <td width="33%"><a href="https://github.com/faxriddinswe/sherzod-english-showcase"><img src="cards/sherzod-showcase.svg" alt="Sherzod English: backend" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/faxriddinswe/Nargiza-Brend-Shop-AI-agent-Bot"><img src="cards/nargiza-bot.svg" alt="Nargiza Brend Shop Bot" width="100%"></a></td>
     <td width="33%"><a href="https://github.com/faxriddinswe/docly"><img src="cards/docly.svg" alt="Docly" width="100%"></a></td>
   </tr>
